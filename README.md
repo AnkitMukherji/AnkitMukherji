@@ -12,6 +12,8 @@ I am a **Project Research Scientist I at CSIR–Institute of Genomics and Integr
 
 My research spans **GenomeIndia population pharmacogenomics**, **Friedreich ataxia transcriptomics**, and **PPP2R2B transcript regulation in SCA12**.
 
+My current work asks how repeat expansions relate to **transcript isoform diversity and alternative 5′ ends**. In SCA12, I am investigating whether the PPP2R2B CAG repeat expansion is associated with altered promoter usage and transcript structure, integrating targeted 5′ RACE long reads with short-read splice-junction evidence. In FRDA, I am studying **FXN isoform diversity across blood, cardiac and neural datasets**, building on blood and cardiomyocyte transcriptomic analyses. The effects on promoter activity, coding potential and protein output remain questions for investigation.
+
 ## Publication highlight
 
 > ### GI-DB · Nucleic Acids Research
